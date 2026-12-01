@@ -18,10 +18,11 @@ Sprint 1: Project Setup
 -Sprint 2: Application Development
 -Develop the core Python code.
 -Implement the favorite artists feature.
--Implement the concert tracking feature.
--Create event saving option.
+-Implement genre feature 
 
 Sprint 3: Testing and Enhancements
+-Implement the concert tracking feature.
+-Create saving option
 -Test application features.
 -Resolve application errors and issues.
 -Enhance user experience.
